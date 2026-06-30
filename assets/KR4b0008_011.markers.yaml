@@ -1,0 +1,34 @@
+canonical_identifier: bkk:krp/KR4b0008/bkk/v1/markers/11
+seq: 11
+markers:
+  front: []
+  body:
+  - {type: xml-element, offset: 3, content: '', id: KR4b0008_CHANT_011-bkkxmlele1}
+  - {type: 'tls:seg', offset: 3, content: '', id: KR4b0008_CHANT_011-1a.1}
+  - {type: 'tls:seg', offset: 3, content: '', id: KR4b0008_CHANT_011-1a.2}
+  - {type: xml-element, offset: 8, content: '', id: KR4b0008_CHANT_011-bkkxmlele2}
+  - {type: xml-element, offset: 8, content: '', id: KR4b0008_CHANT_011-bkkxmlele3}
+  - {type: 'tls:seg', offset: 8, content: '', id: KR4b0008_CHANT_011-1a.3}
+  - {type: punctuation, offset: 8, content: 《, id: KR4b0008_CHANT_011-bkkpn1}
+  - {type: punctuation, offset: 13, content: 》, id: KR4b0008_CHANT_011-bkkpn2}
+  - {type: xml-element, offset: 13, content: '', id: KR4b0008_CHANT_011-bkkxmlele4}
+  - {type: xml-element, offset: 13, content: '', id: KR4b0008_CHANT_011-bkkxmlele5}
+  - {type: 'tls:seg', offset: 13, content: '', id: KR4b0008_CHANT_011-1a.4}
+  - {type: punctuation, offset: 18, content: ，, id: KR4b0008_CHANT_011-bkkpn3}
+  - {type: 'tls:seg', offset: 18, content: '', id: KR4b0008_CHANT_011-1a.5}
+  - {type: punctuation, offset: 23, content: 。, id: KR4b0008_CHANT_011-bkkpn4}
+  - {type: 'tls:seg', offset: 23, content: '', id: KR4b0008_CHANT_011-1a.6}
+  - {type: punctuation, offset: 28, content: ，, id: KR4b0008_CHANT_011-bkkpn5}
+  - {type: 'tls:seg', offset: 28, content: '', id: KR4b0008_CHANT_011-1a.7}
+  - {type: punctuation, offset: 33, content: 。, id: KR4b0008_CHANT_011-bkkpn6}
+  - {type: 'tls:seg', offset: 33, content: '', id: KR4b0008_CHANT_011-1a.8}
+  - {type: punctuation, offset: 38, content: ，, id: KR4b0008_CHANT_011-bkkpn7}
+  - {type: 'tls:seg', offset: 38, content: '', id: KR4b0008_CHANT_011-1a.9}
+  - {type: punctuation, offset: 43, content: 。, id: KR4b0008_CHANT_011-bkkpn8}
+  - {type: 'tls:seg', offset: 43, content: '', id: KR4b0008_CHANT_011-1a.10}
+  - {type: punctuation, offset: 48, content: ，, id: KR4b0008_CHANT_011-bkkpn9}
+  - {type: 'tls:seg', offset: 48, content: '', id: KR4b0008_CHANT_011-1a.11}
+  - {type: punctuation, offset: 53, content: 。, id: KR4b0008_CHANT_011-bkkpn10}
+  - {type: xml-element, offset: 53, content: '', id: KR4b0008_CHANT_011-bkkxmlele6}
+  back: []
+hash: sha256:dce579a5f8db0aab49758fc0070fd64db4aabff8adb2a64f2ce863483279f18d

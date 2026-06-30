@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR4b0008/chant/v1/juan/11
+seq: 11
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 卷十一尚長禽慶贊尚長禽慶贊尚子昔薄宦妻孥共早晚貧賤與富貴讀易悟益損禽生善周遊周遊日已遠去矣尋名山上山豈知反
+  hash: sha256:8be5767761c58c6f8466693b16d3b0f8bf061440aa4a98dfb473599d0b89110d
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR4b0008_CHANT_011-1a.1-h}
+metadata:
+  title: 陶淵明集十一卷
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR4b0008.xml
+hash: sha256:9c7d929d13efe3c2442c00ea551516d366a5aa909b8597235e53b6448ebbcad6
