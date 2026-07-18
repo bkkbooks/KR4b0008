@@ -29,15 +29,15 @@ assets:
   - {seq: 7, filename: KR4b0008_007-WYG.yaml, hash: 'sha256:d3b4c8f324c327e5991ff2b4f5f82347f54b2c677cccd1098dce55fcdbd5fe46'}
   - {seq: 8, filename: KR4b0008_008-WYG.yaml, hash: 'sha256:e92c3247d1e0f5c2bb5857c6234a3cbcc918db833843f51395f32e9c5a603525'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR4b0008_000-WYG.markers.yaml, hash: 'sha256:1e5126586f61148811c123ead8f3c86272f9b48714978f78ce9286d5e5e64a22'}
-  - {seq: 1, role: markers, filename: assets/KR4b0008_001-WYG.markers.yaml, hash: 'sha256:1af27d6fc6202e6c94992ffe7f18b43198f8af401e44fbc00f0d033d82584770'}
-  - {seq: 2, role: markers, filename: assets/KR4b0008_002-WYG.markers.yaml, hash: 'sha256:bea211066bdfabf5143060ad32dbe471bed33bef7c1d4830a737d7614e0dcce7'}
-  - {seq: 3, role: markers, filename: assets/KR4b0008_003-WYG.markers.yaml, hash: 'sha256:a262546fc1fbb12495fe046ad1e4dced34206c38567cf62ecb46fd2823e61264'}
-  - {seq: 4, role: markers, filename: assets/KR4b0008_004-WYG.markers.yaml, hash: 'sha256:4a67030a0413ad948f60a92377d992bdbd25306832f40c3bd48479f5ff7bee22'}
-  - {seq: 5, role: markers, filename: assets/KR4b0008_005-WYG.markers.yaml, hash: 'sha256:3cd8935829fb7c6c83e12643ef10696740ece710707aaa6290ac08eef8355c3c'}
-  - {seq: 6, role: markers, filename: assets/KR4b0008_006-WYG.markers.yaml, hash: 'sha256:4ce6d8934005f438382d760039e5b6f24c83506e5973e979cb8556ce37e7a3a3'}
-  - {seq: 7, role: markers, filename: assets/KR4b0008_007-WYG.markers.yaml, hash: 'sha256:dbc9bbdc6e8cbeef8235598e22aa7239f774a6211664c2be70141e6134dbc823'}
-  - {seq: 8, role: markers, filename: assets/KR4b0008_008-WYG.markers.yaml, hash: 'sha256:a70f474e670e42cc0e69fe338ed742482c13b480016e7505b308080c598d857b'}
+  - {seq: 0, role: markers, filename: assets/KR4b0008_000-WYG.markers.yaml, hash: 'sha256:defea7f52790c66443b5d416f8fd225e0fdd4e6786066ba6754ac5106af44c17'}
+  - {seq: 1, role: markers, filename: assets/KR4b0008_001-WYG.markers.yaml, hash: 'sha256:e145d2dc64c63e32f361d262d0035d93e810e76dfa7460d747b70ee086bd0b7d'}
+  - {seq: 2, role: markers, filename: assets/KR4b0008_002-WYG.markers.yaml, hash: 'sha256:0976b3e40b82bd380b96647fe28339641f1d6511928358ad7c56fdca57616054'}
+  - {seq: 3, role: markers, filename: assets/KR4b0008_003-WYG.markers.yaml, hash: 'sha256:cf75138fb8c6dde7a52a882a9bfa0b0c04de69c634740fab557d6e53db63b242'}
+  - {seq: 4, role: markers, filename: assets/KR4b0008_004-WYG.markers.yaml, hash: 'sha256:3f5c4d4dc7a70adf97c457c2058b2046f2087ca6694c339384e2bb82478cf4a5'}
+  - {seq: 5, role: markers, filename: assets/KR4b0008_005-WYG.markers.yaml, hash: 'sha256:45875ba0065764e156a35b814ffdaa002c66c9762e9405c7d29930500b497a48'}
+  - {seq: 6, role: markers, filename: assets/KR4b0008_006-WYG.markers.yaml, hash: 'sha256:dd11c5cb23b0eba4f99d3d01a0a75fb11aa24dd2250cfd77b81bd9ec56805cd4'}
+  - {seq: 7, role: markers, filename: assets/KR4b0008_007-WYG.markers.yaml, hash: 'sha256:f647b7a9d0d7bc789441fa97ed7c0d80955726cd90953126098f32bd53dc2108'}
+  - {seq: 8, role: markers, filename: assets/KR4b0008_008-WYG.markers.yaml, hash: 'sha256:94d78c742e2fae1ad1fb0d221f151db425e2669e463e42bac80cb01b2148518a'}
 table_of_contents:
 - ref:
     seq: 0
@@ -149,4 +149,4 @@ table_of_contents:
   label: 卷八
   type: section
   level: 1
-hash: sha256:dfea93fc4c1d23236972207e64638a48ebf77a89045be39fb2a15e9a4f3e0073
+hash: sha256:0221e218b5271361a1fa4068e28af2b2134fcb7d5dba725f9ccc73866ee3a1e1
